@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presensi Digital - PT SERVINDO PAPUA BARAT</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <img src="img/logo.png" class="logo" alt="Logo PT Servindo">
+    <h1 class="main-title">PERSENSI DIGITAL</h1>
+    <h3 class="company-name">PT SERVINDO PAPUA BARAT</h3>
+  </div>
+
+
+    <div class="form-group">
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" placeholder="Ketik nama lengkap Anda..." required>
+    </div>
+
+    <div class="form-group">
+      <label for="jabatan">Jabatan</label>
+      <select id="jabatan">
+        <option value="">-- Pilih Jabatan --</option>
+        <option value="Security">Security</option>
+        <option value="Cleaning Service">Cleaning Service</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="status">Status Kehadiran</label>
+      <select id="status" class="status-select">
+        <option value="Masuk">🟢 Masuk Kerja</option>
+        <option value="Pulang">🔴 Pulang Kerja</option>
+        <option value="Izin">🟡 Izin / Sakit</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="catatan">Catatan / Keterangan</label>
+      <textarea id="catatan" placeholder="Isi jika sakit, izin, atau ada keperluan luar..."></textarea>
+    </div>
+
+    <div class="camera-section">
+      <label>Ambil Foto Selfie</label>
+      <div class="video-wrapper">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+      </div>
+      <button type="button" class="btn-capture" onclick="ambilFoto()">📸 Ambil Foto</button>
+    </div>
+
+    <div class="action-section">
+      <button type="button" class="btn-submit" onclick="kirimPresensi()">🚀 Kirim Presensi Sekarang</button>
+      <p id="msg"></p>
+    </div>
+
+
+<script src="js/app.js"></script>
+</body>
+</html>
